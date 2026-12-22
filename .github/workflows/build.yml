@@ -36,10 +36,13 @@ jobs:
           export GCC_BIN=/usr/bin/
           export GCC_HOST_BIN=/usr/bin/
           source edksetup.sh BaseTools
-          build -p STBPkg/STBPkg.dsc -a X64 -t GCC -b DEBUG -v
+          build -p STBPkg/STBPkg.dsc -a X64 -t GCC -b DEBUG -v -j build.log || {
+            cat build.log
+            exit 1
+          }
 
       - name: Upload Firmware Artifact (.fd)
         uses: actions/upload-artifact@v4
         with:
           name: STB-Firmware-ROM
-          path: edk2-src/Build/STBPkg/DEBUG_GCC5/FV/*.fd
+          path: edk2-src/Build/STBPkg/DEBUG_GCC/FV/*.fd
