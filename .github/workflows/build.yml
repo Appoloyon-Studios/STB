@@ -18,9 +18,12 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y build-essential git uuid-dev iasl nasm python3
 
-      - name: Clone Tianocore EDK II and All Submodules
+      - name: Clone Tianocore EDK II
         run: |
-          git clone --recurse-submodules --depth 1 https://github.com/tianocore/edk2.git edk2-src
+          git clone --depth 1 https://github.com/tianocore/edk2.git edk2-src
+          git -C edk2-src submodule update --init --depth 1 \
+            BaseTools/Source/C/BrotliCompress/brotli \
+            MdePkg/Library/MipiSysTLib/mipisyst
 
       - name: Setup Workspace and Compile
         run: |
@@ -30,8 +33,10 @@ jobs:
           make -C BaseTools
           export WORKSPACE=$(pwd)
           export EDK_TOOLS_PATH=$WORKSPACE/BaseTools
+          export GCC_BIN=/usr/bin/
+          export GCC_HOST_BIN=/usr/bin/
           source edksetup.sh BaseTools
-          build -p STBPkg/STBPkg.dsc -a X64 -t GCC5 -b DEBUG -v
+          build -p STBPkg/STBPkg.dsc -a X64 -t GCC -b DEBUG -v
 
       - name: Upload Firmware Artifact (.fd)
         uses: actions/upload-artifact@v4

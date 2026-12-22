@@ -11,9 +11,6 @@
   FvAlignment        = 16
   ERASE_POLARITY     = 1
   MEMORY_MAPPED      = TRUE
-  STICKY_WRITE       = TRUE
-  LOCK_STATUS        = TRUE
-  UNLOCK_STATUS      = TRUE
 
   INF STBPkg/Application/Main/Main.inf
 
@@ -22,6 +19,18 @@
   Size          = 0x00200000
   ErasePolarity = 1
   BlockSize     = 0x10000
-  NumBlocks     = 32
+  NumBlocks     = 0x20
 
+  0x00000000|0x00200000
   FV = FvMain
+
+[Rule.Common.UEFI_APPLICATION]
+  FILE APPLICATION = $(NAMED_GUID) {
+    COMPRESS PI_STD {
+      GUIDED {
+        PE32     PE32                    $(INF_OUTPUT)/$(MODULE_NAME).efi
+        UI       STRING="$(MODULE_NAME)" Optional
+        VERSION  STRING="$(INF_VERSION)" Optional BUILD_NUM=$(BUILD_NUMBER)
+      }
+    }
+  }
