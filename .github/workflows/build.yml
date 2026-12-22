@@ -34,7 +34,7 @@ jobs:
         run: |
           cd edk2-src
           mkdir -p STBPkg
-          cp -a ../STBPkg/. STBPkg/
+          cp -a ../STBPkg/STBPkg/. STBPkg/
           test -f STBPkg/STBPkg.dsc
           make -C BaseTools
           export WORKSPACE=$(pwd)
