@@ -41,6 +41,17 @@ jobs:
           export GCC_BIN=/usr/bin/
           export GCC_HOST_BIN=/usr/bin/
           source edksetup.sh BaseTools
+          python3 - <<'PY'
+          from pathlib import Path
+
+          build_script = Path("BaseTools/Source/Python/build/build.py")
+          source = build_script.read_text()
+          old = "except OSError as X:\n        ReturnCode = RESOURCE_UNKNOWN_ERROR"
+          new = "except OSError as X:\n        traceback.print_exc()\n        ReturnCode = RESOURCE_UNKNOWN_ERROR"
+          if old not in source:
+              raise RuntimeError("Could not instrument EDK II OSError handler")
+          build_script.write_text(source.replace(old, new, 1))
+          PY
           build -p STBPkg/STBPkg.dsc -a X64 -t GCC -b DEBUG -v -n 1 -j build.log || {
             cat build.log
             exit 1
