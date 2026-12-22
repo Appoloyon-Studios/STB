@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout STB Repository
@@ -41,7 +41,7 @@ jobs:
           export GCC_BIN=/usr/bin/
           export GCC_HOST_BIN=/usr/bin/
           source edksetup.sh BaseTools
-          build -p STBPkg/STBPkg.dsc -a X64 -t GCC -b DEBUG -v -n 1 -d 9 -j build.log || {
+          build -p STBPkg/STBPkg.dsc -a X64 -t GCC -b DEBUG -v -n 1 -j build.log || {
             cat build.log
             exit 1
           }
