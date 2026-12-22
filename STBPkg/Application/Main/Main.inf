@@ -11,7 +11,7 @@
 
 [Packages]
   MdePkg/MdePkg.dec
-  STBPkg/STBPkc.dec
+  STBPkg/STBPkg.dec
 
 [LibraryClasses]
   UefiApplicationEntryPoint
