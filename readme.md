@@ -19,4 +19,5 @@ in project root:
 
 in folders:
 in .github/workflows/:
-``
+``build.yml``: Handles building STB and creating the FD file you install.
+in STBPkg:
