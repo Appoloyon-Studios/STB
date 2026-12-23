@@ -9,5 +9,5 @@ This is STB's `README.md` file. It covers what STB is, what each file does, and 
 
 **2. Q: What does each file do?**
 **A:**
-1. LICENSE: Is STBS EULA.
-2.
+1. **LICENSE:** Is STBS EULA.
+2. **THIRD_PARTY_LICENSES:** Holds the License for **Tianocore EDK II**.
