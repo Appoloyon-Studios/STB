@@ -18,4 +18,5 @@ in project root:
 3. ``readme.md``: Is the file your reading right now.
 
 in folders:
-in github
+in .github/workflows/:
+``
