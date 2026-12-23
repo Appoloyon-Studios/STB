@@ -8,6 +8,7 @@ This is STB's `README.md` file. It covers what STB is, what each file does, and 
 **A:** The EULA is located in the `LICENSE` file in the project root, and the third-party licenses are in `THIRD_PARTY_LICENSES` (also in the project root).
 
 **2. Q: What does each file do?**
+
 **A:**
 in project root:
 1. ``LICENSE``: Is STBS EULA.
