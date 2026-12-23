@@ -9,15 +9,19 @@ This is STB's `README.md` file. It covers what STB is, what each file does, and 
 
 **2. Q: What does each file do?**
 
-
-
 **A:**
+
 in project root:
 1. ``LICENSE``: Is STBS EULA.
+
 2. ``THIRD_PARTY_LICENSES``: Holds the License for **Tianocore EDK II**.
+
 3. ``readme.md``: Is the file your reading right now.
 
 in folders:
+
 in .github/workflows/:
+
 ``build.yml``: Handles building STB and creating the FD file you install.
+
 in STBPkg:
