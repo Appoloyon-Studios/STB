@@ -22,3 +22,5 @@ in .github/workflows/:
 
 in STBPkg:
 ``STBPkg.dec``: Handles defining STB so ``build.yml`` knows what its building.
+
+``STBPkg.dsc``: Describes how to compile STB for ``build.yml``
