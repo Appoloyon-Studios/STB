@@ -1,2 +1,21 @@
 STB EULA (End User License Agreement)
- 
+
+
+By downloading, flashing, installing, or using STB (the "Firmware"), you agree to be bound by the terms of this Agreement. If you do not agree, do not flash or use the Firmware.
+1. License Grant
+Appoloyon Studios ("Licensor") grants you a personal, non-exclusive, non-transferable, revocable license to install and use the Firmware in binary form on compatible hardware that you own or control, strictly for [personal, non-commercial / internal business] purposes.
+2. Restrictions
+You may not:
+• Redistribute, sell, rent, lease, or sublicense the Firmware to third parties without prior written permission from the Licensor.
+• Reverse engineer, decompile, disassemble, or modify the Firmware, except to the extent expressly permitted by applicable law.
+• Remove or alter any copyright notices, cryptographic signatures, or branding embedded within the Firmware.
+3. Hardware Risk & "Bricking" Warning
+Flashing UEFI firmware modifies critical system boot code. Improper installation, power loss during flashing, or hardware incompatibility may render your device permanently inoperable ("bricked") and may void your hardware manufacturer's warranty. You assume 100% of the risk associated with flashing and running this Firmware.
+4. Disclaimer of Warranties ("AS IS")
+THE FIRMWARE IS PROVIDED "AS IS" AND "WITH ALL FAULTS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SECURITY, OR NON-INFRINGEMENT. THE LICENSOR DOES NOT WARRANT THAT THE FIRMWARE WILL BE ERROR-FREE OR COMPATIBLE WITH YOUR SPECIFIC HARDWARE.
+5. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES (INCLUDING, WITHOUT LIMITATION, PERMANENT HARDWARE DAMAGE, BRICKED MOTHERBOARDS, DATA LOSS, OR SYSTEM DOWNTIME) ARISING OUT OF THE USE OR INABILITY TO USE THE FIRMWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+6. Third-Party Open-Source Components
+This Firmware may incorporate open-source software components (such as TianoCore EDK II) governed by their own respective licenses (e.g., BSD-2-Clause-Patent). Those components remain subject to their original license terms, which are included in the accompanying THIRD_PARTY_LICENSES file.
+7. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of your country without regard to its conflict of law principles.
