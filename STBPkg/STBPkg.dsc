@@ -1,6 +1,6 @@
 [Defines]
   PLATFORM_NAME                  = STBPkg
-  PLATFORM_GUID                  = 12345678-abcd-ef01-2345-6789abcdef01
+  PLATFORM_GUID                  = 17a4faa7-bef1-49f5-a1b5-f70fbb29ba59
   PLATFORM_VERSION               = 0.1
   DSC_SPECIFICATION              = 0x00010005
   OUTPUT_DIRECTORY               = Build/STBPkg
