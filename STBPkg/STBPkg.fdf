@@ -1,7 +1,7 @@
 [Defines]
   INF_VERSION                    = 0x00010005
   PLATFORM_NAME                  = STBPkg
-  PLATFORM_GUID                  = 12345678-abcd-ef01-2345-6789abcdef01
+  PLATFORM_GUID                  = 7d028aeb-539e-42ed-8535-e4fefab620d8
   PLATFORM_VERSION               = 0.1
   FLASH_DEFINITION               = STBPkg/STBPkg.fdf
 
