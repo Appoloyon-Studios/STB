@@ -31,4 +31,4 @@ in Application/Main:
 
 ``Main.c``: Entry point for STBs control app
 
-``Main.
+``Main.inf``: Defines the source files, libraries, dependencies, and entry point so ``build.yml`` can build STB.
