@@ -26,3 +26,5 @@ in STBPkg:
 ``STBPkg.dsc``: Describes how to compile STB for ``build.yml``.
 
 ``STBPkg.fdf``: Defines the memory layout.
+
+in Application/Main:
