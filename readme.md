@@ -28,3 +28,7 @@ in STBPkg:
 ``STBPkg.fdf``: Defines the memory layout.
 
 in Application/Main:
+
+``Main.c``: Entry point for STBs control app
+
+``Main.
