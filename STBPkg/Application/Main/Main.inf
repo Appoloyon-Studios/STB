@@ -1,7 +1,7 @@
 [Defines]
   INF_VERSION                    = 0x00010005
   BASE_NAME                      = STBMain
-  FILE_GUID                      = 98765432-10fe-dcba-9876-543210fedcba
+  FILE_GUID                      = 95d4e5f0-4e3e-4ef8-b234-4852648953d7
   MODULE_TYPE                    = UEFI_APPLICATION
   VERSION_STRING                 = 0.1
   ENTRY_POINT                    = UefiMain
