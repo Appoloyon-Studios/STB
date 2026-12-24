@@ -1,4 +1,4 @@
-# STB
+# readme.md
 
 This is STB's `README.md` file. It covers what STB is, what each file does, and other helpful details.
 
